@@ -1,0 +1,1 @@
+Digital object migration from CONTENTdm to Vault will be documented here.
